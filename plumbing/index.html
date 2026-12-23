@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Copperwick Plumbing | Sample website</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sample plumbing website: repairs, water heaters, drains and leaks.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1c2b);--ink:light-dark(#10273a,#eaf3f8);--soft:light-dark(#41586a,#b3c7d4);--line:light-dark(#cfdde6,#2a4559);--blue:light-dark(#0c5c99,#0b4a7b);--link:light-dark(#0c5c99,#7cc4f2);--tint:light-dark(#fbe6d8,#3a2419);--copper:#b9521f;--field:light-dark(#fff,#10293d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:24px}
+p{margin:0;max-width:66ch}a{color:var(--link)}
+.band{padding:clamp(48px,6vw,84px) max(16px,calc((100vw - 1200px)/2),4vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:6px;background:var(--copper);color:#fff;font:600 18px/1.2 Barlow,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#9c4217}.btn.alt{background:#fff;color:#0c4674}.btn.alt:hover{background:#dcecf7}
+:focus-visible{outline:3px solid #ffb48a;outline-offset:3px}
+.note{font-size:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.demo{background:#10273a;color:#fff;font-size:15px;padding:9px max(16px,4vw);text-align:center}.demo a{color:#ffc7a6}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:26px;padding:10px max(16px,calc((100vw - 1200px)/2),4vw);background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;font:700 25px/1 "Barlow Semi Condensed",Arial,sans-serif;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:22px}nav a{color:var(--ink);text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline}
+header .btn{min-height:44px;padding:8px 18px;white-space:nowrap}
+@media(max-width:900px){nav{display:none}}@media(max-width:480px){.logo{font-size:20px}header{gap:10px}header .btn{font-size:16px;padding:8px 12px}}
+</style>
+<div class="demo">Sample website by Waheed Arshad. The business, prices and contact details are invented. <a href="https://waheedfreelancer.com">waheedfreelancer.com</a></div>
+<header>
+<a class="logo" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M5 9h13a7 7 0 0 1 7 7v3" fill="none" stroke="#b9521f" stroke-width="7"/><path d="M3 4v10M20 19h10" stroke="#e08a58" stroke-width="4"/><path d="M25 24c3 4 3 7 0 7s-3-3 0-7" fill="#2f9be0"/></svg>Copperwick Plumbing</a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#leak">Leak now?</a><a href="#hours">Hours and area</a><a href="#questions">Questions</a></nav>
+<a class="btn" href="tel:+15555550142">(555) 555-0142</a>
+</header>
+<main id="top">
+<style>
+.hero{background:linear-gradient(#0c5c99,#2a86c4);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,60px);align-items:end;padding-bottom:0;padding-top:clamp(28px,4vw,56px)}
+.hero>div{align-self:center;padding-bottom:36px}.hero h1{font-size:clamp(40px,5.4vw,62px)}.hero p{font-size:19px;margin:18px 0 26px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.hero svg{overflow:visible;display:block;width:100%;height:auto}
+.hero text{font:600 23px Barlow,Arial,sans-serif;fill:#10273a}.hero .w{fill:#fff}
+.flow{stroke-dasharray:4 22;animation:f 1.6s linear infinite}@keyframes f{to{stroke-dashoffset:-26}}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.hero>div{padding-bottom:0}}
+</style>
+<section class="band hero">
+<div><h1>Plumbing repairs, from the shower to the street</h1>
+<p>Leaks, blocked drains, water heaters and new fixtures for homes in Alder Falls. You get the price before we pick up a wrench.</p>
+<div class="acts"><a class="btn" href="#book">Request a visit</a><a class="btn alt" href="#leak">I have a leak now</a></div></div>
+<svg viewBox="0 0 640 560" role="img" aria-label="Cutaway of a house with copper pipes feeding a shower, toilet, kitchen sink, washer, water heater and main valve">
+<defs><linearGradient id="cu" x1="0" x2="1"><stop stop-color="#e79a6b"/><stop offset="1" stop-color="#b9521f"/></linearGradient><linearGradient id="tk" x1="0" x2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9cbd6"/></linearGradient></defs>
+<circle cx="560" cy="80" r="38" fill="#ffd9a8"/>
+<path d="M20 400q40-90 110-102t100 10h180q70-60 130-20t100-10q300-60 900 0v122z" fill="#1f73ad"/>
+<path d="M0 560Q10 396 90 396H1600v164z" fill="#6d3f2a"/><path d="M44 412Q62 392 96 392H1600v16H96q-24 0-36 14z" fill="#4f9a57"/><path d="M0 560Q14 474 100 470t220 4 320-8h960v94z" fill="#5a3222"/>
+<path d="M438 66h40v80h-40z" fill="#93401a"/><path d="M432 58h52v14h-52z" fill="#b9521f"/>
+<path d="M112 172h436v232H112z" fill="#10273a"/><path d="M112 400h436v132H112z" fill="#2b2a2e"/>
+<path d="M330 34 80 180h500z" fill="#8f3c17"/><path d="M330 34 80 180h46L330 62z" fill="#c9703f"/>
+<path d="M124 184h200v104H124z" fill="#cfeaf6"/><path d="M336 184h200v104H336z" fill="#e4f3ee"/>
+<path d="M124 298h200v98H124z" fill="#ffe9c9"/><path d="M336 298h200v98H336z" fill="#f8d9c6"/>
+<path d="M124 408h412v112H124z" fill="#8fa3ae"/><path d="M124 500h412v20H124z" fill="#6f838e"/>
+<g fill="none" stroke="url(#cu)" stroke-width="9" stroke-linejoin="round"><path d="M1600 494H500 M480 494H331V200"/><path d="M331 274H142v-54h26M331 274h110M331 384H284v-28M331 384h90M331 452H226"/></g>
+<g class="flow" fill="none" stroke="#a9e0ff" stroke-width="3" stroke-linecap="round"><path d="M1600 494H331V200"/></g>
+<path d="M160 214h22l6 10h-34z" fill="#5c7280"/><path d="M160 230v14M171 230v18M182 230v14" stroke="#2f9be0" stroke-width="3" stroke-linecap="round"/>
+<path d="M148 252h140v10q0 24-26 24h-88q-26 0-26-24z" fill="#fff"/><path d="M148 252h140v7H148z" fill="#b9cbd6"/>
+<path d="M440 224h34v34h-34z" fill="url(#tk)"/><path d="M470 254h46q0 20-20 24v10h-26z" fill="#fff"/><path d="M468 250h50v7h-50z" fill="#b9cbd6"/>
+<path d="M136 352h176v44H136z" fill="#2c7a8c"/><path d="M130 344h188v9H130z" fill="#fff"/><path d="M194 356v36M254 356v36" stroke="#1d5b69" stroke-width="3"/><path d="M284 344v-14q0-10 12-10t12 9" fill="none" stroke="#5c7280" stroke-width="6"/>
+<rect x="418" y="330" width="66" height="66" rx="5" fill="url(#tk)"/><circle cx="451" cy="367" r="20" fill="#5c7280"/><circle cx="451" cy="367" r="14" fill="#8fd0f2"/><path d="M426 338h18" stroke="#b9521f" stroke-width="5"/>
+<rect x="164" y="424" width="62" height="88" rx="12" fill="url(#tk)"/><path d="M164 446h62" stroke="#93a8b5" stroke-width="4"/><rect x="184" y="480" width="22" height="18" fill="#b9521f"/>
+<circle cx="490" cy="494" r="15" fill="#c9301f"/><circle cx="490" cy="494" r="6" fill="#7d1a10"/><path d="M490 470v12" stroke="#5c7280" stroke-width="6"/>
+<text x="196" y="208">Shower</text><text x="350" y="210">Toilet</text><text x="136" y="320">Kitchen sink</text><text x="350" y="322">Washer</text><text x="236" y="432" style="font-size:21px">Heater</text><text x="412" y="460">Main valve</text>
+</svg>
+</section>
+<style>
+#services{display:grid;gap:34px}.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;border-top:3px solid var(--copper)}
+.list div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;padding:22px 0;border-bottom:1px solid var(--line)}.list p{grid-column:1/-1;color:var(--soft)}.list b{font:600 21px/1.2 "Barlow Semi Condensed",Arial;color:light-dark(#a34516,#f0a273);white-space:nowrap}
+@media(max-width:760px){.list{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="services">
+<h2>What we fix, and what it starts at</h2>
+<div class="list">
+<div><h3>Leaks and burst pipes</h3><b>from $145</b><p>We find the source, repair the pipe and test it under pressure before we leave.</p></div>
+<div><h3>Blocked drains</h3><b>from $120</b><p>Sinks, tubs and floor drains cleared. If it comes back, we can check the line with a camera.</p></div>
+<div><h3>Water heaters</h3><b>from $165</b><p>Repairs for tank and tankless units. For a replacement, you get a written quote first.</p></div>
+<div><h3>Toilets</h3><b>from $110</b><p>Running, rocking or slow to flush. Most repairs only need parts we carry in the van.</p></div>
+<div><h3>Faucets and fixtures</h3><b>from $95</b><p>Supply your own or ask us to bring one. We take the old one away.</p></div>
+<div><h3>Sewer and main lines</h3><b>by quote</b><p>We inspect with a camera and show you the footage before recommending any digging.</p></div>
+</div>
+<p class="note">Sample prices. Yours would go here, or we can leave prices out.</p>
+</section>
+<style>
+#leak{background:var(--copper);color:#fff;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}#leak>div p{margin:16px 0 24px;font-size:18px}
+#leak ol{list-style:none;margin:0;padding:0}#leak li{padding:16px 0;border-top:1px solid #ffffff80}#leak li:last-child{border-bottom:1px solid #ffffff80}#leak li b{display:block;font:700 23px/1.2 "Barlow Semi Condensed",Arial}
+@media(max-width:760px){#leak{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="leak">
+<div><h2>Water coming in? Do this first</h2><p>These steps limit the damage while you wait for a plumber.</p><a class="btn alt" href="tel:+15555550142">Call (555) 555-0142</a></div>
+<ol>
+<li><b>Stay clear of electricity</b>If water is near outlets, wiring or the electrical panel, keep out of that area and call an electrician or your power company.</li>
+<li><b>Close the main valve</b>Usually where the water pipe enters the house, or near the meter. Turn a wheel clockwise, or a lever a quarter turn.</li>
+<li><b>Open the lowest faucet</b>This drains what is left in the pipes.</li>
+<li><b>Take photos, then move things</b>Your insurer may ask for pictures of the damage.</li>
+</ol>
+</section>
+<style>
+#hours{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,80px)}#hours h2{margin-bottom:20px}dl{margin:0}dl div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}dd{margin:0;font-weight:600;text-align:right}
+.towns{columns:2;list-style:none;padding:0;margin:20px 0;font-size:20px;font-weight:500}.towns li{padding:5px 0}
+@media(max-width:760px){#hours{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="hours">
+<div><h2>When we work</h2><dl><div><dt>Monday to Friday</dt><dd>7 am to 6 pm</dd></div><div><dt>Saturday</dt><dd>8 am to 2 pm</dd></div><div><dt>Sunday</dt><dd>Emergencies only</dd></div></dl></div>
+<div><h2>Where we work</h2><p>Based in Alder Falls, and out to these nearby towns:</p><ul class="towns"><li>Alder Falls</li><li>Quarry Bend</li><li>East Tamsin</li><li>Holloway Creek</li><li>Pell Station</li><li>Lower Marrick</li></ul><p class="note">Invented places. A real site would show your towns and a map.</p></div>
+</section>
+<style>
+.rev{background:var(--tint);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 60px;align-items:center}.rev p{font-size:19px}@media(max-width:760px){.rev{grid-template-columns:minmax(0,1fr)}}
+#questions{display:grid;gap:26px}details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:18px 0;font:600 22px/1.25 "Barlow Semi Condensed",Arial}details p{padding-bottom:20px;color:var(--soft)}
+</style>
+<section class="band rev"><h2>Your customers' words go here</h2><p>This space is for real reviews from your own customers, used with their permission, along with your license and insurance details.</p></section>
+<section class="band" id="questions">
+<h2>Before you call</h2>
+<div>
+<details open><summary>Will I know the price first?</summary><p>Yes. We look at the problem, tell you the price, and start only when you agree.</p></details>
+<details><summary>Do I need to be home?</summary><p>An adult needs to let us in and approve the price. After that you can step out if you leave a phone number.</p></details>
+<details><summary>Can you fit a part I bought myself?</summary><p>Usually. Send the brand and model with your request so we can check that it fits.</p></details>
+<details><summary>How can I pay?</summary><p>Card, check or bank transfer once the job is finished.</p></details>
+</div>
+</section>
+<style>
+#book{background:var(--blue);color:#fff;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(28px,5vw,72px)}#book>div p{margin-top:16px;font-size:18px}#book a:not(.btn){color:#fff;font:700 32px "Barlow Semi Condensed",Arial;display:inline-block;margin-top:18px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;background:var(--bg);color:var(--ink);padding:clamp(18px,3vw,32px);border-radius:8px}label{display:grid;gap:6px;font-weight:600}.full{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid light-dark(#7f95a4,#5d7a8e);border-radius:5px;background:var(--field);color:var(--ink);font:16px Barlow,Arial,sans-serif}textarea{min-height:110px;resize:vertical}
+#sent{font-weight:600}#sent:empty{display:none}
+@media(max-width:760px){#book{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}}
+footer{background:#10273a;color:#dbe8f0;display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between;padding:32px max(16px,calc((100vw - 1200px)/2),4vw)}footer a{color:#ffc7a6}
+</style>
+<section class="band" id="book">
+<div><h2>Tell us what's wrong</h2><p>Send the details and we'll call you back during working hours. If water is running, call instead.</p><a href="tel:+15555550142">(555) 555-0142</a></div>
+<form id="req">
+<label for="nm">Your name<input id="nm" name="nm" autocomplete="name" required></label>
+<label for="ph">Phone number<input id="ph" name="ph" type="tel" autocomplete="tel" required></label>
+<label class="full" for="job">What needs fixing?<select id="job" name="job"><option>Leak or burst pipe</option><option>Blocked drain</option><option>Water heater</option><option>Toilet</option><option>Faucet or fixture</option><option>Something else</option></select></label>
+<label class="full" for="msg">Anything we should know?<textarea id="msg" name="msg" placeholder="Where it is, when it started, and what you've tried"></textarea></label>
+<button class="btn full">Send request</button>
+<p class="full" id="sent" role="status"></p>
+</form>
+</section>
+</main>
+<footer><span>Copperwick Plumbing, an invented business for demonstration</span><span>Website by <a href="https://waheedfreelancer.com">Waheed Arshad</a>, waheedbizsolutions@gmail.com</span></footer>
+<script>{const f=document.getElementById('req');f.addEventListener('submit',e=>{e.preventDefault();f.reset();document.getElementById('sent').textContent='This is a sample, so nothing was sent. On your own site, this request would reach your inbox.'})}</script>
+</body>
+</html>
